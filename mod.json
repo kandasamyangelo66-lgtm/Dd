@@ -1,0 +1,13 @@
+{
+  "name": "tsunami-flood",
+  "displayName": "Tsunami Flood",
+  "author": "YourName",
+  "description": "Adds the Tsunami block: a devastating structure that unleashes a slow, unstoppable flood which drowns terrain and destroys every building in its path.",
+  "subtitle": "A spreading flood block, inspired by io Flood servers.",
+  "version": "2.1.4",
+  "main": "tsunamimod.TsunamiMod",
+  "minGameVersion": "159.7",
+  "repo": "kandasamyangelo66-lgtm/Dd",
+  "hidden": false,
+  "java": true
+}
